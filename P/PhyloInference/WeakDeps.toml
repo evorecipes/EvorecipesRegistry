@@ -12,3 +12,11 @@ FASTX = "c2308a5c-f048-11e8-3e65-ad3090521244"
 KernelAbstractions = "63c18a36-062a-441e-b654-da1e3ab1ce7c"
 MCMCChains = "c7f686f2-ff18-58e9-bc7b-31028e88f75d"
 Phylodynamics = "7a4e8c92-3b1f-4d8a-9c56-1e8f0a2b3c4d"
+
+["0.2.0"]
+BEAGLE = "9c2e8a41-7f3b-4d12-8e56-3a1b9c0d2e4f"
+BioSequences = "7e6ae17a-c86d-528c-b3b9-7f778a29fe59"
+FASTX = "c2308a5c-f048-11e8-3e65-ad3090521244"
+KernelAbstractions = "63c18a36-062a-441e-b654-da1e3ab1ce7c"
+MCMCChains = "c7f686f2-ff18-58e9-bc7b-31028e88f75d"
+Phylodynamics = "7a4e8c92-3b1f-4d8a-9c56-1e8f0a2b3c4d"
