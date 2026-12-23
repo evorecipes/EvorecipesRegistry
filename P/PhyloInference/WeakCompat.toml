@@ -28,3 +28,7 @@ Phylodynamics = "0.3"
 ["0.5.0"]
 MCMCChains = "6 - 8"
 Phylodynamics = "0.4"
+
+["0.5.1"]
+MCMCChains = "6 - 8"
+Phylodynamics = "0.4"
